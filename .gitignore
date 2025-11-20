@@ -1,0 +1,16 @@
+# Android
+Lab7/.gradle/
+Lab7/build/
+Lab7/app/build/
+**/local.properties
+
+# Java Spring Boot
+**/target/
+**/*.log
+
+# Firebase keys (ya no tienes pero igual)
+**/firebase-adminsdk.json
+
+# Sistema
+.DS_Store
+Thumbs.db

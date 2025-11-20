@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- color de fondo del círculo -->
+    <solid android:color="@android:color/white" />
+
+    <!-- borde opcional morado -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/purple_500" />
+
+    <!-- sombra suave opcional (no todos los temas la usan) -->
+    <padding
+        android:left="2dp"
+        android:top="2dp"
+        android:right="2dp"
+        android:bottom="2dp" />
+</shape>
